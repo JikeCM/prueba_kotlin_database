@@ -2,4 +2,6 @@
     <string name="app_name">app_datos</string>
     <string name="Guardar">Guardar</string>
     <string name="Mostrar">Mostrar</string>
+    <string name="Nombre">Nombre</string>
+    <string name="Apellidos">Apellidos</string>
 </resources>
